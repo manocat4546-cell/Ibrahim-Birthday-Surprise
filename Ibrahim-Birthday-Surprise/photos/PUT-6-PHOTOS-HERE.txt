@@ -1,0 +1,8 @@
+Add ibrahim-1.jpg through ibrahim-6.jpg to this folder. The website currently shows elegant placeholders until you add them.
+-ibrahim-1.jpg
+-ibrahim-2.jpg
+-ibrahim-3.jpg
+-ibrahim-4.jpg
+-ibrahim-5.jpg
+-ibrahim-6.jpg
+-bouquet .jpg

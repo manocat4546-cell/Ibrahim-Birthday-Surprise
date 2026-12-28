@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="A special birthday experience for Ibrahim.">
+  <title>Dear Ibrahim — A Birthday Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div id="particles" class="particles" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#welcome" aria-label="Ibrahim birthday home"><span class="brand-mark">I</span><span>IBRAHIM <small> A SPECIAL EXPERIENCE</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="top-nav" id="topNav" aria-label="Main navigation">
+      <button class="nav-link active" data-go="0">Welcome</button>
+      <button class="nav-link" data-go="1">Celebration</button>
+      <button class="nav-link" data-go="2">Balloons</button>
+      <button class="nav-link" data-go="3">Cake</button>
+      <button class="nav-link" data-go="4">Memories</button>
+      <button class="nav-link" data-go="5">Birthday Letter</button>
+      <button class="nav-link" data-go="6">A Gift From My Heart</button>
+    </nav>
+    <div class="music-controls">
+      <button id="musicToggle" class="music-btn" title="Play or pause music" aria-label="Play music">♫ <span>Play</span></button>
+      <button id="muteToggle" class="music-btn mute-btn" title="Mute or unmute music" aria-label="Mute music">◖ <span>Sound</span></button>
+    </div>
+  </header>
+
+  <main id="experience">
+    <section class="screen active" id="welcome" data-screen="0">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A MOMENT MADE SPECIAL <span class="eyebrow-line"></span></p>
+        <p class="dear">Dear Ibrahim,</p>
+        <h1>A Special Day<br><span>Is Almost Here.</span></h1>
+        <p class="hero-copy">Something special is waiting for you. A little celebration, a few good wishes, and a moment worth remembering.</p>
+        <div class="countdown-wrap" id="countdown" aria-label="Birthday countdown">
+          <div class="time-unit"><strong id="days">00</strong><span>DAYS</span></div><i>:</i>
+          <div class="time-unit"><strong id="hours">00</strong><span>HOURS</span></div><i>:</i>
+          <div class="time-unit"><strong id="minutes">00</strong><span>MINUTES</span></div><i>:</i>
+          <div class="time-unit"><strong id="seconds">00</strong><span>SECONDS</span></div>
+        </div>
+        <p class="date-note" id="countdownNote">29 DECEMBER 2026 · 12:00 AM · PAKISTAN TIME</p>
+        <button class="primary-btn" data-go="1">Enter the Surprise <span>↗</span></button>
+      </div>
+      <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="screen celebration-screen" id="celebration" data-screen="1">
+      <div class="fireworks" id="fireworks" aria-hidden="true"></div>
+      <div class="section-content centered">
+        <p class="eyebrow">TODAY IS YOUR DAY</p> 
+        <p class="celebration-kicker">A NEW CHAPTER BEGINS</p>
+        <h2 class="mega-title">Happy Birthday<br><span>Ibrahim!</span></h2>
+        <p class="section-copy">Wishing you a day filled with good moments and a year full of possibilities.</p>
+        <button class="outline-btn" id="celebrateAgain">Let's Celebrate! <span>✦</span></button>
+      </div>
+      <div class="confetti-layer" id="confetti" aria-hidden="true"></div>
+    </section>
+
+<section class="screen" id="balloons" data-screen="2">
+  <div class="section-content centered">
+
+    <p class="eyebrow">A FEW WISHES, JUST FOR YOU</p>
+    <h2 class="section-title">Four Wishes for You<span>.</span></h2>
+    <p class="section-copy">
+      Pop each balloon to reveal a little birthday wish.
+    </p>
+
+    <div class="balloon-stage" id="balloonStage">
+
+      <div class="balloon-card">
+        <button class="balloon balloon-blue" data-wish="May happiness always find its way to you." aria-label="Pop balloon 2">
+          <span>2</span><i class="balloon-ribbon"></i>
+        </button>
+        <p class="balloon-card-wish" hidden></p>
+      </div>
+
+      <div class="balloon-card">
+        <button class="balloon balloon-ice" data-wish="May all your dreams come closer to reality." aria-label="Pop balloon 9">
+          <span>9</span><i class="balloon-ribbon"></i>
+        </button>
+        <p class="balloon-card-wish" hidden></p>
+      </div>
+
+      <div class="balloon-card">
+        <button class="balloon balloon-deep" data-wish="May success and peace always be with you." aria-label="Pop balloon 1">
+          <span>1</span><i class="balloon-ribbon"></i>
+        </button>
+        <p class="balloon-card-wish" hidden></p>
+      </div>
+
+      <div class="balloon-card">
+        <button class="balloon balloon-blue" data-wish="Wishing you endless smiles and beautiful moments." aria-label="Pop balloon 2">
+          <span>2</span><i class="balloon-ribbon"></i>
+        </button>
+        <p class="balloon-card-wish" hidden></p>
+      </div>
+
+    </div>
+
+    <button class="primary-btn" id="balloonContinue" data-go="3" hidden>
+      Continue <span>→</span>
+    </button>
+
+  </div>
+</section>
+
+
+    <section class="screen cake-screen" id="cake" data-screen="3">
+      <div class="section-content centered">
+        <p class="eyebrow">MAKE A MOMENT WORTH REMEMBERING</p>
+        <h2 class="section-title">A Wish for You<span>.</span></h2>
+        <p class="section-copy">Take a moment, make a wish, and blow out the candle.</p>
+        <div class="cake-scene">
+          <div class="candle-wrap" id="candle">
+            <div class="flame" id="flame"></div><div class="candle-stick"></div>
+          </div>
+
+
+<div class="cake-top"><span>Happy Birthday</span><b>Ibrahim</b></div>
+<div class="cake-layer layer-top"></div><div class="cake-layer layer-bottom"></div>
+
+
+          <div class="cake-plate"></div>
+        </div>
+        <div class="cake-actions">
+  <button class="primary-btn" id="blowCandle">Blow the candle</button>
+</div>
+        <p class="wish-reveal" id="cakeWish" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="screen" id="memories" data-screen="4">
+      <div class="section-content">
+        <p class="eyebrow centered">MOMENTS TO KEEP</p>
+        <h2 class="section-title centered">Photo Memories<span>.</span></h2>
+        <p class="section-copy centered">A collection of moments. Your photographs can be added here whenever you're ready.</p>
+
+<div class="photo-slider">
+
+  <button class="slider-arrow" id="prevPhoto" aria-label="Previous photo">
+    &#10094;
+  </button>
+
+  <div class="photo-slider-window">
+    <div class="photo-slider-track" id="photoSliderTrack">
+
+      <button class="photo-card" data-photo="photos/ibrahim-1.jpg" data-caption="A moment to remember">
+        <span class="photo-placeholder"><b>01</b><small>ADD PHOTO</small></span>
+        <span class="photo-caption">A moment to remember</span>
+      </button>
+
+      <button class="photo-card" data-photo="photos/ibrahim-2.jpg" data-caption="Good times, great memories">
+        <span class="photo-placeholder"><b>02</b><small>ADD PHOTO</small></span>
+        <span class="photo-caption">Good times, great memories</span>
+      </button>
+
+      <button class="photo-card" data-photo="photos/ibrahim-3.jpg" data-caption="One for the album">
+        <span class="photo-placeholder"><b>03</b><small>ADD PHOTO</small></span>
+        <span class="photo-caption">One for the album</span>
+      </button>
+
+      <button class="photo-card" data-photo="photos/ibrahim-4.jpg" data-caption="A day worth keeping">
+        <span class="photo-placeholder"><b>04</b><small>ADD PHOTO</small></span>
+        <span class="photo-caption">A day worth keeping</span>
+      </button>
+
+      <button class="photo-card" data-photo="photos/ibrahim-5.jpg" data-caption="Another great memory">
+        <span class="photo-placeholder"><b>05</b><small>ADD PHOTO</small></span>
+        <span class="photo-caption">Another great memory</span>
+      </button>
+
+      <button class="photo-card" data-photo="photos/ibrahim-6.jpg" data-caption="Here's to more moments">
+        <span class="photo-placeholder"><b>06</b><small>ADD PHOTO</small></span>
+        <span class="photo-caption">Here's to more moments</span>
+      </button>
+
+    </div>
+  </div>
+
+  <button class="slider-arrow" id="nextPhoto" aria-label="Next photo">
+    &#10095;
+  </button>
+
+</div>
+
+<div class="photo-dots" id="photoDots"></div>
+<div class="memory-continue">
+  <button class="primary-btn" data-go="5">
+    Continue <span>→</span>
+  </button>
+</div>
+
+      </div>
+    </section>
+
+    <section class="screen letter-screen" id="letter" data-screen="5">
+      <div class="section-content centered">
+        <p class="eyebrow">A NOTE FOR YOUR SPECIAL DAY</p>
+        <h2 class="section-title">A Birthday Letter<span>.</span></h2>
+        <p class="section-copy">A few thoughtful words, written especially for this occasion.</p>
+        <div class="envelope" id="envelope">
+          <div class="letter-paper">
+            <p class="letter-to">Dear Ibrahim,</p>
+            <p id="typedLetter" class="typed-letter"></p>
+            <p class="letter-signoff">Best wishes,<br><span>Your Loving Soulmate</span></p>
+          </div>
+          <div class="envelope-back"></div><div class="envelope-flap"></div><div class="envelope-front"></div>
+        </div>
+        <button class="primary-btn" id="openLetter">Open Your Letter <span>↗</span></button>
+<button class="primary-btn" data-go="6">
+  Continue <span>→</span>
+</button>
+        <p class="letter-hint">The message is a thoughtful draft and can be personalized later.</p>
+      </div>
+    </section>
+
+<!-- Final Gift Page -->
+<section class="screen gift-screen" id="thanks" data-screen="6">
+  <div class="section-content centered">
+
+    <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+
+    <h2 class="section-title">
+      A Gift From My Heart<span>.</span>
+    </h2>
+
+    <p class="section-copy">
+      This little surprise was created with love,
+      just to bring a smile to your face.
+    </p>
+
+    <button
+  type="button"
+  class="gift-box"
+  id="giftBox"
+  aria-label="Open your birthday gift"
+  aria-expanded="false"
+>
+  <div class="gift-glow"></div>
+  <div class="gift-lid"></div>
+  <div class="gift-ribbon"></div>
+  <div class="gift-bow"></div>
+  <div class="gift-base"></div>
+</button>
+
+<p class="gift-reveal" id="giftReveal" aria-live="polite" hidden>
+  Happy Birthday, Ibrahim! ❤️
+  May your life always be filled with happiness,
+  love and beautiful surprises.
+</p>
+
+    <p class="gift-signoff">With Love, Always. ❤️</p>
+
+    <button class="primary-btn" id="replay">
+      Replay Your Surprise <span>↻</span>
+    </button>
+
+  </div>
+</section>
+  </main>
+
+  <div class="photo-modal" id="photoModal" role="dialog" aria-modal="true" aria-label="Enlarged photograph">
+    <button class="modal-close" id="modalClose" aria-label="Close photo">×</button>
+    <img id="modalImage" alt="Ibrahim memory">
+    <p id="modalCaption"></p>
+  </div>
+
+  <footer class="site-footer"><span>IBRAHIM · 29 DECEMBER 2026</span><span> A MOMENT MADE SPECIAL <b>✦</b></span></footer>
+  <audio id="backgroundMusic" src="music/instrumental.mp3" loop preload="none"></audio>
+  <script src="js/script.js"></script>
+</body>
+</html>

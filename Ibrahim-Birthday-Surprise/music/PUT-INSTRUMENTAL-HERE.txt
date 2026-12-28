@@ -1,0 +1,2 @@
+Add your chosen instrumental audio file here and name it instrumental.mp3. Music starts only after the Play button is clicked.
+-instrumental.mp3
